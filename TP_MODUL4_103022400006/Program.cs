@@ -1,18 +1,30 @@
 ﻿using System;
+using TP_MODUL4_103022400006;
 
-namespace TP_MODUL4_103022400006
+class Program
 {
-    class Program
+    static void Main(string[] args)
     {
-        static void Main(string[] args)
-        {
-            KodePos kode = new KodePos();
+        KodePos kodePos = new KodePos();
 
-            Console.WriteLine("Kode Pos Batununggal : " + kode.getKodePos("Batununggal"));
-            Console.WriteLine("Kode Pos Kujangsari : " + kode.getKodePos("Kujangsari"));
-            Console.WriteLine("Kode Pos Mengger : " + kode.getKodePos("Mengger"));
+        Console.WriteLine("Batununggal : " + kodePos.getKodePos("Batununggal"));
+        Console.WriteLine("Kujangsari  : " + kodePos.getKodePos("Kujangsari"));
+        Console.WriteLine("Mengger     : " + kodePos.getKodePos("Mengger"));
+        Console.WriteLine("Wates       : " + kodePos.getKodePos("Wates"));
+        Console.WriteLine("Cijaura     : " + kodePos.getKodePos("Cijaura"));
+        Console.WriteLine("Jatisari    : " + kodePos.getKodePos("Jatisari"));
+        Console.WriteLine("Margasari   : " + kodePos.getKodePos("Margasari"));
+        Console.WriteLine("Sekejati    : " + kodePos.getKodePos("Sekejati"));
+        Console.WriteLine("Kebonwaru   : " + kodePos.getKodePos("Kebonwaru"));
+        Console.WriteLine("Maleer      : " + kodePos.getKodePos("Maleer"));
 
-            Console.ReadLine();
-        }
+        Console.WriteLine("");
+
+        DoorMachine door = new DoorMachine();
+
+        door.BukaPintu();
+        door.KunciPintu();
+        door.BukaPintu();
+        door.BukaPintu();
     }
 }
